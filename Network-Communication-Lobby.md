@@ -2,12 +2,14 @@ Communication is done with websockets to enable async responses. The connection 
 
 ## Create a new lobby
 Create Lobby Request:
-`{"type":"createLobby"}`
+
+`{"type":"CreateLobby"}`
 
 Create Lobby Response: 
-`{"type":"createLobby", "lobbyName":"String"}`
+
+`{"type":"CreateLobby", "lobbyName":"String"}`
 
 ## New player joined lobby
 LobbyName not needed as only appropriate clients should get this information.
 
-`{"type":"playerJoined", "playerName":"String"}`
+`{"type":"PlayerJoined", "playerName":"String"}`
