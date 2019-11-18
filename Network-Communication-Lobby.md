@@ -13,7 +13,7 @@ Create Lobby Response:
 
 Join Lobby Request:
 
-`{"type":"JoinLobby", "lobbyName":"String", "playerId":"String"}`
+`{"type":"JoinLobby", "lobbyName":"String", "playerName":"String"}`
 
 Join Lobby Response:
 
