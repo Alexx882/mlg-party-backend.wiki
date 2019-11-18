@@ -18,6 +18,7 @@ Join Lobby Request:
 Join Lobby Response:
 
 `{"type":"JoinLobby", "status":Integer, "playerId":"String"}`
+
 status ... 200->success, 404->lobby does not exist
 
 ## New player joined lobby
