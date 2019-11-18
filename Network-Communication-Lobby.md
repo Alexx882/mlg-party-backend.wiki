@@ -7,7 +7,7 @@ Create Lobby Request:
 
 Create Lobby Response: 
 
-`{"type":"CreateLobby", "lobbyName":"String", "playerId":"String"}`
+`{"type":"CreateLobby", "lobbyName":"String"}`
 
 ## Join lobby
 
@@ -17,7 +17,7 @@ Join Lobby Request:
 
 Join Lobby Response:
 
-`{"type":"JoinLobby", "status":Integer}`
+`{"type":"JoinLobby", "status":Integer, "playerId":"String"}`
 status ... 200->success, 404->lobby does not exist
 
 ## New player joined lobby
