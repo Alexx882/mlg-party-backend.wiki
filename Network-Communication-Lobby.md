@@ -9,6 +9,16 @@ Create Lobby Response:
 
 `{"type":"CreateLobby", "lobbyName":"String", "playerId":"String"}`
 
+## Join lobby
+
+Join Lobby Request:
+
+`{"type":"JoinLobby", "lobbyName":"String", "playerId":"String"}`
+
+Join Lobby Response:
+
+`{"type":"JoinLobby"}`
+
 ## New player joined lobby
 LobbyName not needed as only appropriate clients should get this information.
 
