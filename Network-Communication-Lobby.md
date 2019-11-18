@@ -3,7 +3,7 @@ Communication is done with websockets to enable async responses. The connection 
 ## Create a new lobby
 Create Lobby Request:
 
-`{"type":"CreateLobby"}`
+`{"type":"CreateLobby", "playerName":"String"}`
 
 Create Lobby Response: 
 
