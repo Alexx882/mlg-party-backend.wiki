@@ -23,4 +23,4 @@ status ... 200->success, 404->lobby does not exist
 ## New player joined lobby
 LobbyName not needed as only appropriate clients should get this information.
 
-`{"type":"PlayerJoined", "playerName":"String"}`
+`{"type":"PlayerJoined", "playerNames":["Name1", "Name2"]}`
