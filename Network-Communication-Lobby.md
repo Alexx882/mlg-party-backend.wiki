@@ -17,7 +17,8 @@ Join Lobby Request:
 
 Join Lobby Response:
 
-`{"type":"JoinLobby"}`
+`{"type":"JoinLobby", "status":Integer}`
+status ... 200->success, 404->lobby does not exist
 
 ## New player joined lobby
 LobbyName not needed as only appropriate clients should get this information.
