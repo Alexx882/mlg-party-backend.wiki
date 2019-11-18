@@ -7,7 +7,7 @@ Create Lobby Request:
 
 Create Lobby Response: 
 
-`{"type":"CreateLobby", "lobbyName":"String"}`
+`{"type":"CreateLobby", "lobbyName":"String", "playerId":"String"}`
 
 ## Join lobby
 
