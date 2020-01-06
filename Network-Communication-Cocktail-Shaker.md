@@ -1,3 +1,3 @@
 Send game results:
 
-`{"type":"CocktailShakerResult", "lobbyName":"String", "playerId":"String", "max":int, "avg":int}`
+`{"type":"CocktailShakerResult", "playerId":"String", "max":int, "avg":int}`
