@@ -25,3 +25,12 @@ status ... 200->success, 404->lobby does not exist
 LobbyName not needed as only appropriate clients should get this information.
 
 `{"type":"PlayerJoined", "playerNames":["Name1", "Name2"]}`
+
+## Start first game
+Start Game Request:
+
+`{"type":"StartGame", "lobbyName":"String"}`
+
+Start Game Response:
+
+`{"type":"NextGame", "lobbyName":"String"}`
