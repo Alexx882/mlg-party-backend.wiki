@@ -13,6 +13,7 @@ Game Result message to server:
 Invalid Move message:
 
 `{"type":"TicTacToeError","errorMessage":"String"}`
+
 End of Game:
 
 `{"type":"TicTacToeEndGame","endgameScenarioId":int}`
