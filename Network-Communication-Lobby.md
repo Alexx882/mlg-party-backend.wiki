@@ -50,4 +50,4 @@ Hello Game Request:
 
 Hello Game Response:
 
-`{"type":"HelloGame", "playerId":"String", "lobbyName":"String"}`
+`{"type":"HelloGame", "status":Integer}`
