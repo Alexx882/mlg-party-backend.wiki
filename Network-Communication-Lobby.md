@@ -35,6 +35,14 @@ Start Game Response:
 
 `{"type":"StartGame", "gameEndpoint":"String"}`
 
+### Game Endpoints
+1. /game/shaker
+1. /game/rps
+1. /game/clicker
+1. /game/bomb
+1. /game/tictactoe
+1. /game/snake
+
 ## Identify to the new game
 Hello Game Request:
 
@@ -43,11 +51,3 @@ Hello Game Request:
 Hello Game Response:
 
 `{"type":"HelloGame", "playerId":"String", "lobbyName":"String"}`
-
-### Game Endpoints
-1. /game/shaker
-1. /game/rps
-1. /game/clicker
-1. /game/bomb
-1. /game/tictactoe
-1. /game/snake
