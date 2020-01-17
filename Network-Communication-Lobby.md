@@ -36,7 +36,7 @@ Start Game Response:
 `{"type":"NextGame", "gameEndpoint":"String"}`
 
 ### Game Endpoints
-1. /game/cocktail-shaker
+1. /game/shaker
 1. /game/rps
 1. /game/clicker
 1. /game/bomb
