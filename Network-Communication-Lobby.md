@@ -33,7 +33,7 @@ Start Game Request:
 
 Start Game Response:
 
-`{"type":"NextGame", "gameEndpoint":"String"}`
+`{"type":"StartGame", "gameEndpoint":"String"}`
 
 ### Game Endpoints
 1. /game/shaker
