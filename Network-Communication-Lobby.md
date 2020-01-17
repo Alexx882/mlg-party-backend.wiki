@@ -35,6 +35,15 @@ Start Game Response:
 
 `{"type":"StartGame", "gameEndpoint":"String"}`
 
+## Identify to the new game
+Hello Game Request:
+
+`{"type":"HelloGame", "playerId":"String", "lobbyName":"String"}`
+
+Hello Game Response:
+
+`{"type":"HelloGame", "playerId":"String", "lobbyName":"String"}`
+
 ### Game Endpoints
 1. /game/shaker
 1. /game/rps
