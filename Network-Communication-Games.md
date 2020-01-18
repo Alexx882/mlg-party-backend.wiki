@@ -38,3 +38,7 @@ Selecting an option
 ### Client to server
 Selecting an option
 `{"type":"RpsResult", "playerId":"String", "option":"enum"}`
+
+### Server to client
+Sending both answers 
+`{"type":"RpsReply", "option1":"enum", "option2":"enum"}`
