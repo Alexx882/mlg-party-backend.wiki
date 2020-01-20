@@ -126,4 +126,3 @@ public void registerWebSocketHandlers(WebSocketHandlerRegistry registry) {
 ```
 
 This method gets enforced by the **WebSocketConfigurer** interface. All it does is, to register the CocktailShakerHandler at the endpoint given in **url**. Since the handler itself is a Spring component, it can be injected via constructor in the factory class.
-
