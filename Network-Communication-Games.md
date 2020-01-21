@@ -1,7 +1,7 @@
 ## Generic Game
 Game Result Response:
 
-`{"type":"GameFinished", "winnerId":"String"}`
+`{"type":"GameFinished", "winnerId":"String", "ranking":[{"id":"String","name":"String","points":Integer}, ...]}`
 
 ## Cocktail Shaker
 Game Result message to server:
