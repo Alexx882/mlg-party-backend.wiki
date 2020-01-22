@@ -32,7 +32,7 @@ Trying to make a new move:
 
 ### Client to server
 Selecting an option
-`{"type":"QuizResult", "playerId":"String", "correct":"boolean"}`
+`{"type":"QuizResult", "playerId":"String", "won":"boolean"}`
 
 ## Rock Paper Scissor
 ### Client to server
