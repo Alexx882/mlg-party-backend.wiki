@@ -1,5 +1,7 @@
 Communication is done with websockets to enable async responses. The connection is closed if the game starts.
 
+ws://test.nope-api.systems:8091
+
 ## Create a new lobby
 Create Lobby Request:
 
