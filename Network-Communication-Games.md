@@ -1,4 +1,10 @@
 ## Generic Game
+Game Result Request:
+
+This has to be added for each game request.
+
+`{"type":CONCRETE_GAME, "lobbyId":"String"}`
+
 Game Result Response:
 
 `{"type":"GameFinished", "winnerId":"String", "ranking":[{"id":"String","name":"String","points":Integer}, ...]}`
@@ -6,7 +12,7 @@ Game Result Response:
 ## Cocktail Shaker
 Game Result message to server:
 
-`{"type":"CocktailShakerResult", "playerId":"String", "max":int, "avg":int}`
+`{"type":"CocktailShakerResult", "lobbyId":"String", "playerId":"String", "max":int, "avg":int}`
 
 ## TicTacToe
 ### Server to Client
@@ -32,7 +38,7 @@ Trying to make a new move:
 
 ### Client to server
 Selecting an option
-`{"type":"QuizResult", "playerId":"String", "won":"boolean"}`
+`{"type":"QuizResult", "lobbyId":"String", "playerId":"String", "won":"boolean"}`
 
 ## Rock Paper Scissor
 ### Client to server
